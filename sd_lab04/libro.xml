@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE LIBRO [
+<!-- DTD para documento tipo Libro -->
+<!ELEMENT LIBRO (TITULO, AUTORES, EDITORIAL, EDICION, FECHA, ISBN, DESCRIPCION, TABLA_CONTENIDO)>
+<!ELEMENT TITULO (#PCDATA)>
+<!ELEMENT AUTORES (AUTOR+)>
+<!ELEMENT AUTOR (NOMBRE, BIOGRAFIA?)>
+<!ELEMENT NOMBRE (#PCDATA)>
+<!ELEMENT BIOGRAFIA (#PCDATA)>
+<!ELEMENT EDITORIAL (NOMBRE_EDITORIAL, CIUDAD, PAIS)>
+<!ELEMENT NOMBRE_EDITORIAL (#PCDATA)>
+<!ELEMENT CIUDAD (#PCDATA)>
+<!ELEMENT PAIS (#PCDATA)>
+<!ELEMENT EDICION (#PCDATA)>
+<!ELEMENT FECHA (MES?, ANIO)>
+<!ELEMENT MES (#PCDATA)>
+<!ELEMENT ANIO (#PCDATA)>
+<!ELEMENT ISBN (#PCDATA)>
+<!ELEMENT DESCRIPCION (#PCDATA)>
+<!ELEMENT TABLA_CONTENIDO (CAPITULO+)>
+<!ELEMENT CAPITULO (NUMERO, TITULO_CAP, SUBTEMAS)>
+<!ELEMENT NUMERO (#PCDATA)>
+<!ELEMENT TITULO_CAP (#PCDATA)>
+<!ELEMENT SUBTEMAS (SUBTEMA+)>
+<!ELEMENT SUBTEMA (#PCDATA)>
+]>
+<LIBRO>
+  <TITULO>Introduccion a los Sistemas Distribuidos</TITULO>
+  <AUTORES>
+    <AUTOR>
+      <NOMBRE>Andrew S. Tanenbaum</NOMBRE>
+      <BIOGRAFIA>
+        Profesor emerito de la Vrije Universiteit Amsterdam,
+        reconocido por sus contribuciones a sistemas operativos
+        y redes de computadoras.
+      </BIOGRAFIA>
+    </AUTOR>
+    <AUTOR>
+      <NOMBRE>Maarten Van Steen</NOMBRE>
+      <BIOGRAFIA>
+        Profesor de la Universidad de Twente, especialista en
+        sistemas distribuidos de gran escala.
+      </BIOGRAFIA>
+    </AUTOR>
+  </AUTORES>
+  <EDITORIAL>
+    <NOMBRE_EDITORIAL>Pearson Education</NOMBRE_EDITORIAL>
+    <CIUDAD>Amsterdam</CIUDAD>
+    <PAIS>Paises Bajos</PAIS>
+  </EDITORIAL>
+  <EDICION>3ra Edicion</EDICION>
+  <FECHA>
+    <ANIO>2017</ANIO>
+  </FECHA>
+  <ISBN>978-1-543-05738-2</ISBN>
+  <DESCRIPCION>
+    Texto de referencia clasico para el estudio de sistemas distribuidos,
+    cubre comunicacion, nombrado, sincronizacion, consistencia, replicacion
+    y tolerancia a fallos.
+  </DESCRIPCION>
+  <TABLA_CONTENIDO>
+    <CAPITULO>
+      <NUMERO>1</NUMERO>
+      <TITULO_CAP>Introduccion</TITULO_CAP>
+      <SUBTEMAS>
+        <SUBTEMA>Que es un sistema distribuido</SUBTEMA>
+        <SUBTEMA>Objetivos de diseno</SUBTEMA>
+        <SUBTEMA>Tipos de sistemas distribuidos</SUBTEMA>
+      </SUBTEMAS>
+    </CAPITULO>
+    <CAPITULO>
+      <NUMERO>2</NUMERO>
+      <TITULO_CAP>Arquitecturas</TITULO_CAP>
+      <SUBTEMAS>
+        <SUBTEMA>Estilos arquitectonicos</SUBTEMA>
+        <SUBTEMA>Arquitecturas centralizadas</SUBTEMA>
+        <SUBTEMA>Arquitecturas descentralizadas</SUBTEMA>
+        <SUBTEMA>Arquitecturas hibridas</SUBTEMA>
+      </SUBTEMAS>
+    </CAPITULO>
+    <CAPITULO>
+      <NUMERO>3</NUMERO>
+      <TITULO_CAP>Procesos</TITULO_CAP>
+      <SUBTEMAS>
+        <SUBTEMA>Hilos en sistemas distribuidos</SUBTEMA>
+        <SUBTEMA>Virtualizacion</SUBTEMA>
+        <SUBTEMA>Clientes y servidores</SUBTEMA>
+      </SUBTEMAS>
+    </CAPITULO>
+    <CAPITULO>
+      <NUMERO>4</NUMERO>
+      <TITULO_CAP>Comunicacion</TITULO_CAP>
+      <SUBTEMAS>
+        <SUBTEMA>Llamada a procedimiento remoto (RPC)</SUBTEMA>
+        <SUBTEMA>Comunicacion orientada a mensajes</SUBTEMA>
+        <SUBTEMA>Comunicacion orientada a flujo</SUBTEMA>
+      </SUBTEMAS>
+    </CAPITULO>
+  </TABLA_CONTENIDO>
+</LIBRO>

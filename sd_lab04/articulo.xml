@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ARTICULO [
+<!-- DTD para documento tipo Articulo Academico -->
+<!ELEMENT ARTICULO (TITULO, AUTORES, REVISTA, FECHA, RESUMEN, PALABRAS_CLAVE, SECCIONES, REFERENCIAS)>
+<!ELEMENT TITULO (#PCDATA)>
+<!ELEMENT AUTORES (AUTOR+)>
+<!ELEMENT AUTOR (NOMBRE, AFILIACION, EMAIL?)>
+<!ELEMENT NOMBRE (#PCDATA)>
+<!ELEMENT AFILIACION (#PCDATA)>
+<!ELEMENT EMAIL (#PCDATA)>
+<!ELEMENT REVISTA (NOMBRE_REVISTA, VOLUMEN, NUMERO, ISSN?)>
+<!ELEMENT NOMBRE_REVISTA (#PCDATA)>
+<!ELEMENT VOLUMEN (#PCDATA)>
+<!ELEMENT NUMERO (#PCDATA)>
+<!ELEMENT ISSN (#PCDATA)>
+<!ELEMENT FECHA (MES, ANIO)>
+<!ELEMENT MES (#PCDATA)>
+<!ELEMENT ANIO (#PCDATA)>
+<!ELEMENT RESUMEN (#PCDATA)>
+<!ELEMENT PALABRAS_CLAVE (PALABRA+)>
+<!ELEMENT PALABRA (#PCDATA)>
+<!ELEMENT SECCIONES (SECCION+)>
+<!ELEMENT SECCION (TITULO_SECCION, CONTENIDO)>
+<!ELEMENT TITULO_SECCION (#PCDATA)>
+<!ELEMENT CONTENIDO (PARRAFO+)>
+<!ELEMENT PARRAFO (#PCDATA)>
+<!ELEMENT REFERENCIAS (REFERENCIA+)>
+<!ELEMENT REFERENCIA (AUTORES_REF, TITULO_REF, PUBLICACION, ANIO_REF)>
+<!ELEMENT AUTORES_REF (#PCDATA)>
+<!ELEMENT TITULO_REF (#PCDATA)>
+<!ELEMENT PUBLICACION (#PCDATA)>
+<!ELEMENT ANIO_REF (#PCDATA)>
+]>
+<ARTICULO>
+  <TITULO>Sistemas Distribuidos y Tolerancia a Fallos en Entornos Cloud</TITULO>
+  <AUTORES>
+    <AUTOR>
+      <NOMBRE>Max Soncco Mamani</NOMBRE>
+      <AFILIACION>Universidad Nacional de San Agustin, Arequipa</AFILIACION>
+      <EMAIL>msonccoma@unsa.edu.pe</EMAIL>
+    </AUTOR>
+  </AUTORES>
+  <REVISTA>
+    <NOMBRE_REVISTA>Revista Latinoamericana de Informatica</NOMBRE_REVISTA>
+    <VOLUMEN>12</VOLUMEN>
+    <NUMERO>3</NUMERO>
+    <ISSN>2345-6789</ISSN>
+  </REVISTA>
+  <FECHA>
+    <MES>06</MES>
+    <ANIO>2026</ANIO>
+  </FECHA>
+  <RESUMEN>
+    Este articulo analiza los mecanismos de tolerancia a fallos en arquitecturas
+    de sistemas distribuidos desplegados en entornos de computacion en la nube,
+    evaluando su rendimiento y disponibilidad bajo condiciones de carga alta.
+  </RESUMEN>
+  <PALABRAS_CLAVE>
+    <PALABRA>sistemas distribuidos</PALABRA>
+    <PALABRA>tolerancia a fallos</PALABRA>
+    <PALABRA>computacion en la nube</PALABRA>
+    <PALABRA>disponibilidad</PALABRA>
+  </PALABRAS_CLAVE>
+  <SECCIONES>
+    <SECCION>
+      <TITULO_SECCION>Introduccion</TITULO_SECCION>
+      <CONTENIDO>
+        <PARRAFO>
+          Los sistemas distribuidos modernos enfrentan el reto de mantener
+          alta disponibilidad ante fallos parciales de sus componentes.
+        </PARRAFO>
+      </CONTENIDO>
+    </SECCION>
+    <SECCION>
+      <TITULO_SECCION>Marco Teorico</TITULO_SECCION>
+      <CONTENIDO>
+        <PARRAFO>
+          El teorema CAP establece que ningun sistema distribuido puede garantizar
+          simultaneamente consistencia, disponibilidad y tolerancia a particiones.
+        </PARRAFO>
+      </CONTENIDO>
+    </SECCION>
+    <SECCION>
+      <TITULO_SECCION>Conclusiones</TITULO_SECCION>
+      <CONTENIDO>
+        <PARRAFO>
+          Los experimentos demuestran que los algoritmos de consenso como Raft
+          ofrecen mejor rendimiento en entornos con latencia variable.
+        </PARRAFO>
+      </CONTENIDO>
+    </SECCION>
+  </SECCIONES>
+  <REFERENCIAS>
+    <REFERENCIA>
+      <AUTORES_REF>Lamport, L.</AUTORES_REF>
+      <TITULO_REF>Paxos Made Simple</TITULO_REF>
+      <PUBLICACION>ACM SIGACT News</PUBLICACION>
+      <ANIO_REF>2001</ANIO_REF>
+    </REFERENCIA>
+    <REFERENCIA>
+      <AUTORES_REF>Ongaro, D.; Ousterhout, J.</AUTORES_REF>
+      <TITULO_REF>In Search of an Understandable Consensus Algorithm</TITULO_REF>
+      <PUBLICACION>USENIX ATC</PUBLICACION>
+      <ANIO_REF>2014</ANIO_REF>
+    </REFERENCIA>
+  </REFERENCIAS>
+</ARTICULO>

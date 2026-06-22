@@ -1,0 +1,60 @@
+# ── Java compiled output ──────────────────────────────────────────
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ── C / C++ compiled output ───────────────────────────────────────
+*.o
+*.a
+*.so
+*.out
+*.exe
+*.dll
+
+# ── Python ───────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+*.pyc
+
+# ── Temporary / OS files ─────────────────────────────────────────
+~$*
+Thumbs.db
+.DS_Store
+*.tmp
+*.log
+
+# ── Archives (keep .zip lab files unless you want to exclude them)
+*.zip

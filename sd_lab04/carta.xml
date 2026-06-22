@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE CARTA [
+<!-- DTD para documento tipo Carta -->
+<!ELEMENT CARTA (REMITENTE, DESTINATARIO, LUGAR, FECHA, ASUNTO, CUERPO, DESPEDIDA, FIRMA)>
+<!ELEMENT REMITENTE (NOMBRE, DIRECCION, EMAIL?)>
+<!ELEMENT DESTINATARIO (NOMBRE, CARGO?, INSTITUCION?)>
+<!ELEMENT NOMBRE (#PCDATA)>
+<!ELEMENT CARGO (#PCDATA)>
+<!ELEMENT INSTITUCION (#PCDATA)>
+<!ELEMENT DIRECCION (#PCDATA)>
+<!ELEMENT EMAIL (#PCDATA)>
+<!ELEMENT LUGAR (#PCDATA)>
+<!ELEMENT FECHA (DIA, MES, ANIO)>
+<!ELEMENT DIA (#PCDATA)>
+<!ELEMENT MES (#PCDATA)>
+<!ELEMENT ANIO (#PCDATA)>
+<!ELEMENT ASUNTO (#PCDATA)>
+<!ELEMENT CUERPO (PARRAFO+)>
+<!ELEMENT PARRAFO (#PCDATA)>
+<!ELEMENT DESPEDIDA (#PCDATA)>
+<!ELEMENT FIRMA (#PCDATA)>
+]>
+<CARTA>
+  <REMITENTE>
+    <NOMBRE>Max Soncco Mamani</NOMBRE>
+    <DIRECCION>Av. Independencia 123, Arequipa</DIRECCION>
+    <EMAIL>max.soncco@ejemplo.com</EMAIL>
+  </REMITENTE>
+  <DESTINATARIO>
+    <NOMBRE>Dr. Percy Huertas</NOMBRE>
+    <CARGO>Director de Escuela</CARGO>
+    <INSTITUCION>Universidad Nacional de San Agustin</INSTITUCION>
+  </DESTINATARIO>
+  <LUGAR>Arequipa</LUGAR>
+  <FECHA>
+    <DIA>15</DIA>
+    <MES>06</MES>
+    <ANIO>2026</ANIO>
+  </FECHA>
+  <ASUNTO>Solicitud de constancia de estudios</ASUNTO>
+  <CUERPO>
+    <PARRAFO>
+      Me dirijo a usted con el debido respeto para solicitarle
+      la emision de una constancia de estudios correspondiente
+      al semestre academico 2026-A.
+    </PARRAFO>
+    <PARRAFO>
+      Dicho documento es requerido para tramites correspondientes
+      al alumno.
+    </PARRAFO>
+    <PARRAFO>
+      Sin otro particular, quedo de usted en espera de una
+      respuesta favorable.
+    </PARRAFO>
+  </CUERPO>
+  <DESPEDIDA>Atentamente,</DESPEDIDA>
+  <FIRMA>Max Soncco Mamani</FIRMA>
+</CARTA>
